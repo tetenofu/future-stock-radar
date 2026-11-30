@@ -4,7 +4,7 @@
 
 ## Highest research scores
 
-### META — research score 78.08 / technical score 69.0
+### META — research score 77.46 / technical score 66.5
 
 - Company: Meta Platforms, Inc.
 - Sector / industry: Communication Services / Internet Content & Information
@@ -13,7 +13,7 @@
 - Valuation heuristic: 60.0
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Amazon.com (AMZN) Is Negotiating Muse AI Access To Its Shopping Platform | Anthropic Stock Jumps to Reveal Its True Place in the AI Trade | Meta Disrupts AI-Driven Commerce | Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan | JPMorgan Flags Major Turning Point for AI Stocks
+- Headlines: CoreWeave seeks $4.3 billion loan tied to Meta contract | Everyone stopped talking about Meta's Muse AI. The usage data tells a different story. | Jensen Huang heads to Capitol Hill as Lisa Su stacks wins | Meta's Muse AI agent is winning over holiday shoppers this year | Acorns CEO: You should get to decide where your tax dollars go
 
 ### 285A.T — research score 74.12 / technical score 31.5
 
@@ -24,7 +24,7 @@
 - Valuation heuristic: 71.66666666666667
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Kioxia Stock Has Soared 21% in Two Days After an Nvidia SSD Test | Global markets rebound as tech shares recover and tariff fears ease | Kioxia jumps 14% after Nvidia collaboration as chip stocks rebound | SanDisk Trades at 4.6x Earnings—And Still Got Cut in Half | Kioxia Stocks Jump 9.95% as Memory Names Rebound After Huang's Return
+- Headlines: Kioxia Stocks Jump 12.38% as Nikkei Reclaims 60,000 on Memory Buying | Kioxia Holdings And 2 Japanese Growth Stocks To Watch | Kioxia Stocks Jump 8.86% as Nvidia SSD Test and Index Buying Lift Shares | Kioxia Stock Has Soared 21% in Two Days After an Nvidia SSD Test | Global markets rebound as tech shares recover and tariff fears ease
 
 **Optional local-model review**
 
@@ -45,13 +45,13 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 5802.T — research score 71.67 / technical score 35.0
+### 5802.T — research score 70.42 / technical score 35.0
 
 - Company: SUMITOMO ELECTRIC INDUSTRIES
 - Sector / industry: Consumer Cyclical / Auto Parts
 - Growth score: 90.0
 - Quality score: 73.33333333333333
-- Valuation heuristic: 88.33333333333333
+- Valuation heuristic: 83.33333333333333
 - Data status: ok
 - Risk notes: Technical trend score is weak
 - Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook | Japan Joins the Data Center Rush. These Stocks Can Benefit.
@@ -60,22 +60,7 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### NVDA — research score 69.75 / technical score 34.0
-
-- Company: NVIDIA Corporation
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: Why this portfolio manager says investors should 'avoid the neoclouds' | PacSun CEO talks brand resurgence, holiday shopping season boom | Can AI earn a spot in the creative world? Ja Rule think so. | All these Nvidia headlines are just noise: Why you should keep watching AI spending | Stocks snap from a $6 trillion washout to a $3 trillion surge as Nvidia, Micron, and SpaceX bounce back
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### 6701.T — research score 68.54 / technical score 52.5
+### 6701.T — research score 69.29 / technical score 55.5
 
 - Company: NEC CORP
 - Sector / industry: Technology / Information Technology Services
@@ -86,16 +71,20 @@ skipped: max_llm_symbols limit
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
 - Headlines: Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow | NEC (TSE:6701) Stock Price Cools As Q2 Earnings Raise Stakes | Japanese cybersecurity stocks rally as PHP flaw spurs demand
 
-### AAPL — research score 68.38 / technical score 83.5
+### AVGO — research score 68.92 / technical score 54.0
 
-- Company: Apple Inc.
-- Sector / industry: Technology / Consumer Electronics
-- Growth score: 60.0
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
 - Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
+- Valuation heuristic: 28.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Apple gains smartphone share as memory crunch squeezes budget Android phones | Qualcomm Is Betting Big on a $5 Billion Opportunity. Here’s What It Could Mean for the Stock | Is Walmart Stock Priced Like 1999 Again? | SoFi’s 500-Stock ETF Doesn’t Weight Strictly by Size. SFY Tilts America’s Biggest Companies Toward Growth | The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008
+- Headlines: Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia | Anthropic “a Train Wreck” per Veteran Investor. Here’s the Bear Case in Numbers | Broadcom, AMD and Micron Offer Nvidia’s AI Exposure “Without All the Drama,” per Gil Luria | Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase | Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### 6525.T — research score 67.88 / technical score 31.5
 
@@ -112,7 +101,33 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### MSFT — research score 67.88 / technical score 51.5
+### AAPL — research score 67.75 / technical score 81.0
+
+- Company: Apple Inc.
+- Sector / industry: Technology / Consumer Electronics
+- Growth score: 60.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 36.666666666666664
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Should Buy Rating Require Action From Coinbase (COIN) Investors? | Apple Partners With CNN, BBC and AP to Upgrade Siri AI | Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More | Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones | Citi’s Top Global Smartphone Stocks to Watch in a Downcycle
+
+### NVDA — research score 67.04 / technical score 31.5
+
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 43.333333333333336
+- Data status: ok
+- Risk notes: Technical trend score is weak
+- Headlines: Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town | Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. | AI stocks face an uncomfortable reality despite Wall Street's recent rally | Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings | Amazon is coming for Nvidia. Does it stand a chance?
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### MSFT — research score 66.38 / technical score 45.5
 
 - Company: Microsoft Corporation
 - Sector / industry: Technology / Software - Infrastructure
@@ -121,22 +136,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 36.666666666666664
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027? | Anthropic Just Hit an $81 Billion Run Rate—Why Wall Street’s Post-IPO Jitters Are a Gift | SoFi’s 500-Stock ETF Doesn’t Weight Strictly by Size. SFY Tilts America’s Biggest Companies Toward Growth | Why Is Microsoft (MSFT) Down 7.6% Since Last Earnings Report? | What you should expect from the November jobs report
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### AVGO — research score 67.0 / technical score 38.0
-
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk; Technical trend score is weak
-- Headlines: Qualcomm Is Betting Big on a $5 Billion Opportunity. Here’s What It Could Mean for the Stock | SEALSQ (LAES) Stock Is Up 22.0% Today Without Company News | Jensen Huang Said Nvidia’s Blackwell Chips Were Too Big to Smuggle. Bloomberg Just Found Them in China. | Prediction: Broadcom Stock Could Have Another Big Year as AI Chip Revenue Accelerates | 10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years
+- Headlines: Jensen Huang heads to Capitol Hill as Lisa Su stacks wins | Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off | Cyber Monday and the fight inside the White House over Nvidia | Should Buy Rating Require Action From Coinbase (COIN) Investors? | AI stocks face an uncomfortable reality despite Wall Street's recent rally
 
 **Optional local-model review**
 
