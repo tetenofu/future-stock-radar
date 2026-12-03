@@ -3,13 +3,13 @@
 This is an evidence summary, not an automatic strategy change.
 The system does not silently rewrite scoring weights.
 
-- Evaluated observations: 606
-- return_1d: n=575, mean=-0.0100, median=-0.0113, win rate=0.416, worst=-0.2146
-- return_5d: n=479, mean=-0.0241, median=-0.0303, win rate=0.403, worst=-0.3837
-- return_20d: n=62, mean=-0.0893, median=-0.0767, win rate=0.258, worst=-0.3702
-- excess_return_1d: n=575, mean=-0.0080, median=-0.0087, win rate=0.423, worst=-0.1745
-- excess_return_5d: n=479, mean=-0.0179, median=-0.0219, win rate=0.420, worst=-0.3493
-- excess_return_20d: n=62, mean=-0.0741, median=-0.0703, win rate=0.339, worst=-0.3572
+- Evaluated observations: 637
+- return_1d: n=606, mean=-0.0088, median=-0.0088, win rate=0.426, worst=-0.2146
+- return_5d: n=510, mean=-0.0138, median=-0.0222, win rate=0.431, worst=-0.3837
+- return_20d: n=90, mean=-0.0762, median=-0.0644, win rate=0.333, worst=-0.3845
+- excess_return_1d: n=606, mean=-0.0073, median=-0.0078, win rate=0.432, worst=-0.1745
+- excess_return_5d: n=510, mean=-0.0104, median=-0.0129, win rate=0.447, worst=-0.3493
+- excess_return_20d: n=90, mean=-0.0634, median=-0.0514, win rate=0.400, worst=-0.3818
 
 ## Decision gate
 
