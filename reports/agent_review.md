@@ -13,33 +13,37 @@
 - Valuation heuristic: 71.66666666666667
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Kioxia Stocks Jump 12.38% as Nikkei Reclaims 60,000 on Memory Buying | SK hynix Is About to Become the Largest Shareholder in Kioxia. What That Means for SKHY Stock. | Kioxia Holdings And 2 Japanese Growth Stocks To Watch | Kioxia Stocks Jump 8.86% as Nvidia SSD Test and Index Buying Lift Shares | Kioxia Stock Has Soared 21% in Two Days After an Nvidia SSD Test
+- Headlines: Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market. | European Markets Open Mixed, FTSE 100 Continues Record Run | Kioxia Stocks Jump 12.38% as Nikkei Reclaims 60,000 on Memory Buying | SK hynix Is About to Become the Largest Shareholder in Kioxia. What That Means for SKHY Stock. | Kioxia Holdings And 2 Japanese Growth Stocks To Watch
 
 **Optional local-model review**
 
 skipped: max_llm_symbols limit
 
-### META — research score 76.0 / technical score 69.0
+### META — research score 76.71 / technical score 63.5
 
 - Company: Meta Platforms, Inc.
 - Sector / industry: Communication Services / Internet Content & Information
 - Growth score: 90.0
 - Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
+- Valuation heuristic: 60.0
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Berkshire could drop 99% and still beat the S&P: Buffett's lesson | Only Two "Magnificent Seven" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now? | She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught | MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway | This Chart Highlights the Biggest Debate About Hyperscalers Right Now
+- Headlines: More Anthropic Exposure, Coming to You Soon | Meta Wants AI Beyond Your Phone. Smart Glasses May Be Just the Beginning | Democrats Take the Gavel in January With Apple and Meta in Sight—The Hidden Trap Retail Bulls Are Ignoring | Shopify’s AI Agent Sales Rose 3.3x. TBPN Hosts Warn It’s “a Mirage” Without 100x Next Year | Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning
 
-### 6701.T — research score 73.42 / technical score 72.0
+### 5803.T — research score 73.08 / technical score 34.0
 
-- Company: NEC CORP
-- Sector / industry: Technology / Information Technology Services
-- Growth score: 70.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 78.33333333333333
+- Company: FUJIKURA
+- Sector / industry: Industrials / Conglomerates
+- Growth score: 100.0
+- Quality score: 86.66666666666667
+- Valuation heuristic: 71.66666666666667
 - Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow | NEC (TSE:6701) Stock Price Cools As Q2 Earnings Raise Stakes | Japanese cybersecurity stocks rally as PHP flaw spurs demand
+- Risk notes: Technical trend score is weak
+- Headlines: Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff | Fujikura (TSE:5803) Stock Could Be Cheap Based On Cash Flow | Fujikura (TSE:5803) Following Raised Outlook And Dividend Looks Cheap Or Still Pricey | Fujikura raises full-year forecast after 1H operating profit more than doubles | Kioxia Fell 13% and SoftBank Fell 7% as the Blue Wave Hit Tokyo
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### 5802.T — research score 71.92 / technical score 46.0
 
@@ -50,22 +54,33 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 78.33333333333333
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Nikkei Rises 0.3%, Led by AI-Related Stocks | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook | Japan Joins the Data Center Rush. These Stocks Can Benefit.
 
 **Optional local-model review**
 
 skipped: max_llm_symbols limit
 
-### AVGO — research score 71.04 / technical score 62.5
+### 6701.T — research score 71.75 / technical score 72.0
 
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 28.333333333333332
+- Company: NEC CORP
+- Sector / industry: Technology / Information Technology Services
+- Growth score: 70.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 71.66666666666667
 - Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Jensen Huang returns to offense ahead of his Senate testimony | Berkshire could drop 99% and still beat the S&P: Buffett's lesson | Broadcom (AVGO) Stock Gets Fair Value Trim As AI Optimism Meets Valuation Caution | Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook | Tech, Media & Telecom Roundup: Market Talk
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow | NEC (TSE:6701) Stock Price Cools As Q2 Earnings Raise Stakes | Japanese cybersecurity stocks rally as PHP flaw spurs demand
+
+### MSFT — research score 71.12 / technical score 49.5
+
+- Company: Microsoft Corporation
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 90.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 51.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Bill Gates warns Congress that AI will start to erase jobs soon | Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good | IREN Sinks 9% as OpenAI Falls Behind Its Revenue Targets | Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises | Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro
 
 **Optional local-model review**
 
@@ -86,16 +101,16 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 5803.T — research score 69.75 / technical score 34.0
+### NVDA — research score 69.62 / technical score 28.5
 
-- Company: FUJIKURA
-- Sector / industry: Industrials / Conglomerates
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
 - Growth score: 100.0
-- Quality score: 86.66666666666667
-- Valuation heuristic: 58.333333333333336
+- Quality score: 93.33333333333333
+- Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff | Fujikura (TSE:5803) Stock Could Be Cheap Based On Cash Flow | Fujikura (TSE:5803) Following Raised Outlook And Dividend Looks Cheap Or Still Pricey | Fujikura raises full-year forecast after 1H operating profit more than doubles | Kioxia Fell 13% and SoftBank Fell 7% as the Blue Wave Hit Tokyo
+- Headlines: What Huang's testimony revealed about Nvidia's succession planning | Nvidia stock drops amid renewed AI trade jitters | Trump: Huang faced 'toughest questions that I've seen in a long time' | Could the government nationalize AI within the next six months? | OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble
 
 **Optional local-model review**
 
@@ -110,33 +125,18 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? | Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued? | AI Partnership Altering The Investment Case For Palantir Stock (PLTR)? | Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now? | Why Did Palantir Stock Jump?
+- Headlines: Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro | Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic? | Management Raised The Bar For Palantir Stock; Does The Chart Agree? | Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense? | Thiel Buys $122M, Sankar Sells $20M: Mixed Signals From Palantir Insiders
 
-### MSFT — research score 68.79 / technical score 48.5
+### AVGO — research score 68.0 / technical score 42.0
 
-- Company: Microsoft Corporation
-- Sector / industry: Technology / Software - Infrastructure
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 43.333333333333336
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Jensen Huang returns to offense ahead of his Senate testimony | Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal | Spy agencies demand massive security overhaul as AI cracks encryption | Beyond Nvidia: Where the AI Boom Goes Next | BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### 6857.T — research score 67.62 / technical score 40.5
-
-- Company: ADVANTEST CORP
-- Sector / industry: Technology / Semiconductor Equipment & Materials
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
 - Growth score: 100.0
 - Quality score: 93.33333333333333
 - Valuation heuristic: 36.666666666666664
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Asian Equities Off Their Highs After Nvidia CEO’s Testimony | 3 Japanese Growth Stocks With Earnings Growth Over 22% | SoftBank Group Stocks Rise 3.50% as Chip Rally Lifts Nikkei Above 60,000 | Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street | Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
+- Headlines: Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro | Michael Wilson Added Broadcom to Morgan Stanley’s Buy List Monday. Today It’s Down 5% as OpenAI’s Revenue Report Hits AI Chips | Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue | Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing | Trump Heads to TSMC’s Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI’s Revenue Rattles Chip Stocks
 
 **Optional local-model review**
 
