@@ -4,7 +4,7 @@
 
 ## Highest research scores
 
-### 285A.T — research score 76.88 / technical score 42.5
+### 285A.T — research score 78.25 / technical score 48.0
 
 - Company: KIOXIA HOLDINGS CORPORATION
 - Sector / industry: Technology / Semiconductors
@@ -28,7 +28,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Wall Street drops as AI growth worries mount, Tesla tumbles | Why Arm Stock Was Falling Today | Data center firms return to junk-bond market with $6.7B in deals | Star Tech Investor Gavin Baker’s Top 5 Stock Picks | Meta Stocks Rise 3.11% as Muse AI Agent Lands in the EU
+- Headlines: Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember | Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade | 3 things Meta needs to get right to stay ahead of Big Tech | Meta ends NDA requirements for data centers | The reason data center projects keep government NDAs secret
 
 ### 5802.T — research score 73.92 / technical score 49.0
 
@@ -45,6 +45,17 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
+### 6701.T — research score 73.75 / technical score 80.0
+
+- Company: NEC CORP
+- Sector / industry: Technology / Information Technology Services
+- Growth score: 70.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 71.66666666666667
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow | NEC (TSE:6701) Stock Price Cools As Q2 Earnings Raise Stakes
+
 ### 5803.T — research score 73.08 / technical score 34.0
 
 - Company: FUJIKURA
@@ -60,43 +71,6 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 6701.T — research score 72.38 / technical score 74.5
-
-- Company: NEC CORP
-- Sector / industry: Technology / Information Technology Services
-- Growth score: 70.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 71.66666666666667
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow | NEC (TSE:6701) Stock Price Cools As Q2 Earnings Raise Stakes
-
-### MSFT — research score 71.12 / technical score 49.5
-
-- Company: Microsoft Corporation
-- Sector / industry: Technology / Software - Infrastructure
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Why OpenAI's growth rate is becoming Microsoft's problem | Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft | Microsoft stock is getting crushed. OpenAI's slowdown may be to blame | This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks | Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### PLTR — research score 69.92 / technical score 68.0
-
-- Company: Palantir Technologies Inc.
-- Sector / industry: Technology / Software - Infrastructure
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 18.333333333333332
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase | Cathie Wood Exits BYD Entirely After Selling Nearly 500,000 Shares in November | Cathie Wood Dumps Palantir Stock -- But Won't Let Go of $438 Million Stake | C3.ai Stock Crashes After Pulling Its Guidance, and Its Problems Don't End There | Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently
-
 ### NVDA — research score 69.62 / technical score 28.5
 
 - Company: NVIDIA Corporation
@@ -106,7 +80,48 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Where investors should be looking for opportunity beyond AI | Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms | Should investors expect Nvidia stock to suffer further? | Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal | CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast
+- Headlines: Does Jensen Huang face a higher standard? | Justice Department indicts Chinese executive in Nvidia chip smuggling case | Nvidia needs to make its valuation look cheap again: 3 charts to watch | US intelligence is investigating whether Megaspeed is a Chinese government front | Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### PLTR — research score 69.17 / technical score 65.0
+
+- Company: Palantir Technologies Inc.
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 18.333333333333332
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Palantir Stocks Edge Lower as ARK Invest Extends Its Selling Streak | What's Going On With Palantir Stock Tuesday | DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This. | Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last? | $10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030?
+
+### 6525.T — research score 68.38 / technical score 33.5
+
+- Company: KOKUSAI ELECTRIC CORPORATION
+- Sector / industry: Technology / Semiconductor Equipment & Materials
+- Growth score: 100.0
+- Quality score: 80.0
+- Valuation heuristic: 60.0
+- Data status: ok
+- Risk notes: Technical trend score is weak
+- Headlines: AI, Oil Outlooks Relatively Calm, Asian Stock Markets Gain | Asia Stocks Get Tech Boost But Gains Look Fragile | Nvidia Results, AI-Sector Outlook Roil Asian Stock Markets | Asian Stock Markets Rise Amid CoreWeave Earnings-Trigged AI Optimism | Kokusai Electric (TSE:6525) Stock Still Looks Rich Against Cash Flow Value
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### MSFT — research score 68.29 / technical score 46.5
+
+- Company: Microsoft Corporation
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 90.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 43.333333333333336
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: The reason data center projects keep government NDAs secret | Microsoft: Government should be able to block 'dangerous' AI models | 1 Big Cloud Opportunity That Could Transform Oracle’s Future | Microsoft Stocks Rise 1.94% and Retake the World's Third-Largest Company Spot | The smartphone and PC market will continue to collapse in 2027
 
 **Optional local-model review**
 
@@ -121,22 +136,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 36.666666666666664
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week | Nvidia stock leads chip sector lower as Micron gets a downgrade | Prediction: Broadcom Will Skyrocket After Dec. 9. Here's Why | Broadcom Stocks Fall 3.75% Two Days Before a $21.7 Billion AI Test | The DOJ Just Blew Up the Bear Case on Nvidia—Why I Can’t Stop Buying a 103%-Growth Monopoly at $139
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### 6525.T — research score 67.88 / technical score 31.5
-
-- Company: KOKUSAI ELECTRIC CORPORATION
-- Sector / industry: Technology / Semiconductor Equipment & Materials
-- Growth score: 100.0
-- Quality score: 80.0
-- Valuation heuristic: 60.0
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: Asia Stocks Get Tech Boost But Gains Look Fragile | Nvidia Results, AI-Sector Outlook Roil Asian Stock Markets | Asian Stock Markets Rise Amid CoreWeave Earnings-Trigged AI Optimism | Kokusai Electric (TSE:6525) Stock Still Looks Rich Against Cash Flow Value | Tech Rebound, Sinking Crude Boost Asian Stock Markets
+- Headlines: 5 Best Stocks to Buy and Hold For 2027 | Dan Ives Says Nvidia Is “Three Years Ahead.” SemiAnalysis Says Amazon’s Trainium3 Beats It on Cost per Performance. Who’s Right? | Cantor Eyes $600 for Broadcom—Here’s the Hidden Catalyst Behind That Bold Target | The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor | Broadcom Turned $1,000 Into $18,893 in 10 Years, 5.7x What the S&P 500 Did
 
 **Optional local-model review**
 
