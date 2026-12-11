@@ -4,22 +4,7 @@
 
 ## Highest research scores
 
-### 285A.T — research score 78.25 / technical score 48.0
-
-- Company: KIOXIA HOLDINGS CORPORATION
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 71.66666666666667
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan | Kioxia Holdings And 2 Japanese Quality Stocks To Improve Your Portfolio | Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High | Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### META — research score 75.38 / technical score 66.5
+### META — research score 76.75 / technical score 72.0
 
 - Company: Meta Platforms, Inc.
 - Sector / industry: Communication Services / Internet Content & Information
@@ -28,9 +13,9 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Amazon plans to launch portable AI gadgets in 2027 | Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq | Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? | Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks | Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans
+- Headlines: Google puts AI on your face with new smart glasses | 3 reasons Meta Muse is uniquely advantaged to win the AI agent race | Why Meta will win the AI agent race | Anthropic is winning as cracks emerge in the AI boom | Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due
 
-### 6701.T — research score 75.38 / technical score 86.5
+### 6701.T — research score 74.62 / technical score 83.5
 
 - Company: NEC CORP
 - Sector / industry: Technology / Information Technology Services
@@ -41,16 +26,27 @@ skipped: max_llm_symbols limit
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
 - Headlines: It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow
 
-### 5802.T — research score 73.92 / technical score 49.0
+### AVGO — research score 74.62 / technical score 68.5
 
-- Company: SUMITOMO ELECTRIC INDUSTRIES
-- Sector / industry: Consumer Cyclical / Auto Parts
-- Growth score: 90.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 83.33333333333333
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 36.666666666666664
 - Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Nvidia stock pops as chip sector attempts to rebound | Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered | Nvidia vs. Broadcom: Which chip stock do you want in your portfolio? | Broadcom's mystery AI chip customer could be SpaceX, analysts say | Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance
+
+### 285A.T — research score 74.62 / technical score 33.5
+
+- Company: KIOXIA HOLDINGS CORPORATION
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 71.66666666666667
+- Data status: ok
+- Risk notes: Technical trend score is weak
+- Headlines: Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan | Kioxia Holdings And 2 Japanese Quality Stocks To Improve Your Portfolio | Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High
 
 **Optional local-model review**
 
@@ -71,6 +67,21 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
+### 5802.T — research score 70.67 / technical score 41.0
+
+- Company: SUMITOMO ELECTRIC INDUSTRIES
+- Sector / industry: Consumer Cyclical / Auto Parts
+- Growth score: 90.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 78.33333333333333
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
 ### MSFT — research score 70.38 / technical score 46.5
 
 - Company: Microsoft Corporation
@@ -80,13 +91,13 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First | Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | Palantir CEO Alex Karp on AI's future | Could Washington's AI pushback end up hindering open-weight models? | Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street
+- Headlines: Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI | Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA | Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong | Arista Networks Offers Growth at a Reasonable Price | Why Estée Lauder is building a unified data hub
 
 **Optional local-model review**
 
 skipped: max_llm_symbols limit
 
-### NVDA — research score 69.62 / technical score 28.5
+### NVDA — research score 70.38 / technical score 31.5
 
 - Company: NVIDIA Corporation
 - Sector / industry: Technology / Semiconductors
@@ -95,7 +106,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry | Could Washington's AI pushback end up hindering open-weight models? | Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist | Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street | Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee
+- Headlines: Anthropic is winning as cracks emerge in the AI boom | AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game | AI leaders are running the 'worst PR campaign I have ever seen,' analyst says | Who has more influence: The 'Bank of Nvidia' or the Fed? | Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens
 
 **Optional local-model review**
 
@@ -110,9 +121,9 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US | Palantir CEO Alex Karp on AI's future | Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry | Alex Karp: China’s government is ‘fascist masquerading as capitalists,’ but don’t underestimate it | Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate
+- Headlines: Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US | Palantir's Stock Is Flat in 2026. Is It a Buy for 2027? | Palantir Stock Keeps Falling. The Fed's Latest Move Is Adding Pressure | Anthropic Stock At $116: Is The Index Buying Priced In? | Alex Karp Called Anthropic’s CEO ‘One of the Most Important Business People of My Generation,’ But Wall Street’s ‘Rich on Something That’s Not Actually Working’
 
-### 6525.T — research score 69.0 / technical score 36.0
+### 6525.T — research score 68.5 / technical score 34.0
 
 - Company: KOKUSAI ELECTRIC CORPORATION
 - Sector / industry: Technology / Semiconductor Equipment & Materials
@@ -122,21 +133,6 @@ skipped: max_llm_symbols limit
 - Data status: ok
 - Risk notes: Technical trend score is weak
 - Headlines: Nvidia Outlook Damps Asian Stock Markets | AI, Oil Outlooks Relatively Calm, Asian Stock Markets Gain | Asia Stocks Get Tech Boost But Gains Look Fragile | Nvidia Results, AI-Sector Outlook Roil Asian Stock Markets | Asian Stock Markets Rise Amid CoreWeave Earnings-Trigged AI Optimism
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### AVGO — research score 66.67 / technical score 45.0
-
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 28.333333333333332
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries | Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns | Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom | Q4 earnings roundup: Broadcom and Adobe both beat estimates | 15 things to like about Broadcom's Q4
 
 **Optional local-model review**
 
