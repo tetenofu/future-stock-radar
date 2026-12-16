@@ -4,7 +4,18 @@
 
 ## Highest research scores
 
-### 6701.T — research score 74.75 / technical score 84.0
+### AVGO — research score 75.25 / technical score 71.0
+
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 36.666666666666664
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector | What’s Moving Markets Today? | Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia | Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders | OpenAI’s First In-House AI Chip Champs Nvidia’s Vera Rubin
+
+### 6701.T — research score 74.62 / technical score 83.5
 
 - Company: NEC CORP
 - Sector / industry: Technology / Information Technology Services
@@ -15,29 +26,7 @@
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
 - Headlines: It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow
 
-### META — research score 74.5 / technical score 63.0
-
-- Company: Meta Platforms, Inc.
-- Sector / industry: Communication Services / Internet Content & Information
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Stocks fall with energy shares, US Treasury yields dip | Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy? | AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong | Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage
-
-### AVGO — research score 73.88 / technical score 65.5
-
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data | Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off | Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery | Nvidia Stock Hits New Low On Relaxed Chip Financing
-
-### 285A.T — research score 73.88 / technical score 30.5
+### 285A.T — research score 74.62 / technical score 33.5
 
 - Company: KIOXIA HOLDINGS CORPORATION
 - Sector / industry: Technology / Semiconductors
@@ -47,6 +36,32 @@
 - Data status: ok
 - Risk notes: Technical trend score is weak
 - Headlines: 3 Japanese Defensive Stocks With Up To 46% Net Profit Margin | Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan | Kioxia Holdings And 2 Japanese Quality Stocks To Improve Your Portfolio
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### META — research score 74.5 / technical score 63.0
+
+- Company: Meta Platforms, Inc.
+- Sector / industry: Communication Services / Internet Content & Information
+- Growth score: 90.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 51.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development | How OpenAI’s Delayed IPO Could Become a Risk for Oracle Stock | Anthropic stock falls as states sue to halt advanced AI development | Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six | Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?
+
+### 5802.T — research score 72.42 / technical score 43.0
+
+- Company: SUMITOMO ELECTRIC INDUSTRIES
+- Sector / industry: Consumer Cyclical / Auto Parts
+- Growth score: 90.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 83.33333333333333
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
 
 **Optional local-model review**
 
@@ -76,22 +91,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive | 3 AI Stocks With Revenue Growth Up To 35% | AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong | 24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### 5802.T — research score 70.17 / technical score 34.0
-
-- Company: SUMITOMO ELECTRIC INDUSTRIES
-- Sector / industry: Consumer Cyclical / Auto Parts
-- Growth score: 90.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 83.33333333333333
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+- Headlines: 4 Low-Effort Ways To Start Generating Passive Income in 2027 | Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks | Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six | Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering | Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller
 
 **Optional local-model review**
 
@@ -106,13 +106,13 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Nvidia stock hits lowest level since May 2025 | Nvidia stock sinks further, erases 50% of its market cap value since October peak | Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Nvidia stopping shipments of approved AI chips to China: Report
+- Headlines: Anthropic in talks to buy $17 billion in Nvidia chips | Stock market today: Dow, S&P 500, Nasdaq waver as tech leads shaky recovery, Nvidia stock edges higher | Could the next stage of the AI boom see new leadership step up to the plate? | Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble | Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates
 
 **Optional local-model review**
 
 skipped: max_llm_symbols limit
 
-### PLTR — research score 68.67 / technical score 63.0
+### PLTR — research score 69.17 / technical score 65.0
 
 - Company: Palantir Technologies Inc.
 - Sector / industry: Technology / Software - Infrastructure
@@ -121,9 +121,9 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know | Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms | AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks | 5 Best 10x Stocks to Buy Now | Palantir shares climb on Zeta Global $525 million Tealium deal
+- Headlines: Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out | Palantir Technologies (PLTR) Rallied on Strong Operating Results | Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031 | Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang | Palantir and Zeta add Tealium data to expanded partnership
 
-### 6525.T — research score 67.12 / technical score 28.5
+### 6525.T — research score 67.88 / technical score 31.5
 
 - Company: KOKUSAI ELECTRIC CORPORATION
 - Sector / industry: Technology / Semiconductor Equipment & Materials
