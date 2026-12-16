@@ -4,29 +4,7 @@
 
 ## Highest research scores
 
-### META — research score 76.75 / technical score 72.0
-
-- Company: Meta Platforms, Inc.
-- Sector / industry: Communication Services / Internet Content & Information
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT | Outages hit Meta and Microsoft Azure. Neither was a cyberattack. | 5 Best Blue Chip Stocks to Buy for Next 5 Years | Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?
-
-### AVGO — research score 74.62 / technical score 68.5
-
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Nvidia investors may be walking into a dangerous trap | Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal | AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? | Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall | Citi’s top semiconductor stock picks for 2027
-
-### 6701.T — research score 74.0 / technical score 81.0
+### 6701.T — research score 74.75 / technical score 84.0
 
 - Company: NEC CORP
 - Sector / industry: Technology / Information Technology Services
@@ -36,6 +14,28 @@
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
 - Headlines: It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow
+
+### META — research score 74.5 / technical score 63.0
+
+- Company: Meta Platforms, Inc.
+- Sector / industry: Communication Services / Internet Content & Information
+- Growth score: 90.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 51.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Stocks fall with energy shares, US Treasury yields dip | Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy? | AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong | Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage
+
+### AVGO — research score 73.88 / technical score 65.5
+
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 36.666666666666664
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data | Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off | Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery | Nvidia Stock Hits New Low On Relaxed Chip Financing
 
 ### 285A.T — research score 73.88 / technical score 30.5
 
@@ -76,22 +76,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT | Outages hit Meta and Microsoft Azure. Neither was a cyberattack. | 5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027 | $500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### NVDA — research score 70.38 / technical score 31.5
-
-- Company: NVIDIA Corporation
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 56.666666666666664
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: DeepSeek's Huawei Chips Challenge US AI Export Controls | How China's DeepSeek is moving the AI goalposts | Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT | Asia stocks near 3-week low as Oracle offers little relief to AI worries | Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.
+- Headlines: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow | Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive | 3 AI Stocks With Revenue Growth Up To 35% | AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong | 24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone
 
 **Optional local-model review**
 
@@ -112,7 +97,22 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### PLTR — research score 69.29 / technical score 65.5
+### NVDA — research score 69.62 / technical score 28.5
+
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 56.666666666666664
+- Data status: ok
+- Risk notes: Technical trend score is weak
+- Headlines: Nvidia stock hits lowest level since May 2025 | Nvidia stock sinks further, erases 50% of its market cap value since October peak | Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Nvidia stopping shipments of approved AI chips to China: Report
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### PLTR — research score 68.67 / technical score 63.0
 
 - Company: Palantir Technologies Inc.
 - Sector / industry: Technology / Software - Infrastructure
@@ -121,9 +121,9 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Palantir Among Early Winners From Congress' Stop-Gap Funding Bill | Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote | 3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META) | BigBear.ai Trades at a 55% Discount: Is a Turnaround Likely in 2027? | Still Hold High Conviction in AI Trade? Buy These 4 ETFs Before '26 Ends
+- Headlines: Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know | Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms | AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks | 5 Best 10x Stocks to Buy Now | Palantir shares climb on Zeta Global $525 million Tealium deal
 
-### 6525.T — research score 67.88 / technical score 31.5
+### 6525.T — research score 67.12 / technical score 28.5
 
 - Company: KOKUSAI ELECTRIC CORPORATION
 - Sector / industry: Technology / Semiconductor Equipment & Materials
