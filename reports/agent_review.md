@@ -13,24 +13,24 @@
 - Valuation heuristic: 71.66666666666667
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: 3 Japanese Defensive Stocks With Up To 46% Net Profit Margin | Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan | Kioxia Holdings And 2 Japanese Quality Stocks To Improve Your Portfolio
+- Headlines: Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results | 3 Japanese Defensive Stocks With Up To 46% Net Profit Margin | Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan
 
 **Optional local-model review**
 
 skipped: max_llm_symbols limit
 
-### AVGO — research score 75.88 / technical score 73.5
+### META — research score 77.38 / technical score 74.5
 
-- Company: Broadcom Inc.
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
+- Company: Meta Platforms, Inc.
+- Sector / industry: Communication Services / Internet Content & Information
+- Growth score: 90.0
 - Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
+- Valuation heuristic: 51.666666666666664
 - Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales | Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman | Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers | NVIDIA and Broadcom: two AI growth stocks compared
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch | Meta loses High Court battle over Online Safety Act | US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts | Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties | AI Bubble Or Boom? Why The Answer May Lie In Token Economics.
 
-### 6701.T — research score 75.5 / technical score 87.0
+### 6701.T — research score 74.5 / technical score 83.0
 
 - Company: NEC CORP
 - Sector / industry: Technology / Information Technology Services
@@ -40,17 +40,6 @@ skipped: max_llm_symbols limit
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
 - Headlines: It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow
-
-### META — research score 74.5 / technical score 63.0
-
-- Company: Meta Platforms, Inc.
-- Sector / industry: Communication Services / Internet Content & Information
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman | Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales | Tokens Will Drive AI Stocks Forward Or Derail Them. What Investors Should Know. | What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To | Own Oracle Stock? The Case Rests On One Thing
 
 ### 5803.T — research score 74.46 / technical score 39.5
 
@@ -67,6 +56,17 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
+### AVGO — research score 74.42 / technical score 76.0
+
+- Company: Broadcom Inc.
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 28.333333333333332
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys | Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways | S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide | Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises | Before You Buy Broadcom Stock, Settle This
+
 ### 5802.T — research score 73.17 / technical score 51.0
 
 - Company: SUMITOMO ELECTRIC INDUSTRIES
@@ -82,7 +82,33 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 6525.T — research score 71.38 / technical score 45.5
+### 6857.T — research score 70.75 / technical score 53.0
+
+- Company: ADVANTEST CORP
+- Sector / industry: Technology / Semiconductor Equipment & Materials
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 36.666666666666664
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound | Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound | Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next? | Asia stocks tumble as AI funding fears hammer chipmakers | Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### PLTR — research score 70.67 / technical score 71.0
+
+- Company: Palantir Technologies Inc.
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 18.333333333333332
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys | This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir) | Is Fastly (FSLY) Priced For Too Much Future Cash Flow? | Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning? | Jim Cramer: Citi Sees Anthropic at “More Than a Trillion Dollars in Annual Sales” by 2031. It’s Cheaper Than Palantir
+
+### 6525.T — research score 70.62 / technical score 42.5
 
 - Company: KOKUSAI ELECTRIC CORPORATION
 - Sector / industry: Technology / Semiconductor Equipment & Materials
@@ -97,36 +123,6 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 6857.T — research score 70.75 / technical score 53.0
-
-- Company: ADVANTEST CORP
-- Sector / industry: Technology / Semiconductor Equipment & Materials
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 36.666666666666664
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next? | Asia stocks tumble as AI funding fears hammer chipmakers | Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches | How New Die Level Prober Will Impact Tokyo Seimitsu Stock | Advantest Stocks Fall 5.83% as Tokyo Chip Names Slide on OpenAI Doubts
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### MSFT — research score 70.38 / technical score 46.5
-
-- Company: Microsoft Corporation
-- Sector / industry: Technology / Software - Infrastructure
-- Growth score: 90.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity | Your Dividend Fund Isn’t the Hiding Place You Think: Two of Its Top Four Stocks Are in Bear Markets | OpenAI Could Make Its IPO Filing Public as Soon as February | What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To | NVDA Halts China Shipments: How Much Revenue At Risk?
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
 ### NVDA — research score 70.38 / technical score 31.5
 
 - Company: NVIDIA Corporation
@@ -136,7 +132,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: Technical trend score is weak
-- Headlines: Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck | Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal | Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate | Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | AI is now building the AI labs, from code to chips
+- Headlines: The stock market just staged a monster rally. Don't believe the hype. | Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad | Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing | The AI trade is back as funding fears ease | Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
 
 **Optional local-model review**
 
