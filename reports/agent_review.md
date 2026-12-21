@@ -28,35 +28,9 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch | Meta loses High Court battle over Online Safety Act | US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts | Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties | AI Bubble Or Boom? Why The Answer May Lie In Token Economics.
+- Headlines: Stop buying crap: Stacy London's new rules of smart shopping | Why the AI rally is accelerating | Following Lightbridge And Meta News Is Oklo (OKLO) Still Below Fair Value? | Ways to survive the AI trade in 2027, catalysts to Nvidia rally | If OpenAI Doesn’t Have IPO, Anthropic Will Soar
 
-### 6701.T — research score 74.5 / technical score 83.0
-
-- Company: NEC CORP
-- Sector / industry: Technology / Information Technology Services
-- Growth score: 70.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 71.66666666666667
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation' | NEC (TSE:6701) Stock May Be 13% Above Fair Value On Cash Flow
-
-### 5803.T — research score 74.46 / technical score 39.5
-
-- Company: FUJIKURA
-- Sector / industry: Industrials / Conglomerates
-- Growth score: 100.0
-- Quality score: 86.66666666666667
-- Valuation heuristic: 71.66666666666667
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff | Fujikura (TSE:5803) Stock Could Be Cheap Based On Cash Flow | Fujikura (TSE:5803) Following Raised Outlook And Dividend Looks Cheap Or Still Pricey | Fujikura raises full-year forecast after 1H operating profit more than doubles | Kioxia Fell 13% and SoftBank Fell 7% as the Blue Wave Hit Tokyo
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### AVGO — research score 74.42 / technical score 76.0
+### AVGO — research score 75.29 / technical score 79.5
 
 - Company: Broadcom Inc.
 - Sector / industry: Technology / Semiconductors
@@ -65,7 +39,48 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 28.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys | Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways | S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide | Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises | Before You Buy Broadcom Stock, Settle This
+- Headlines: Oracle stock rises on AI trade optimism, US government data initiative | Broadcom stock wavers after report reveals deeper financial ties to OpenAI | Is SPUS Worth Buying After A 10% Drop? | These 3 Stocks Could Be Bigger Winners Than Investors Expect | ‘As NVIDIA Goes, Goes the Market,’ Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan
+
+### MSFT — research score 73.75 / technical score 60.0
+
+- Company: Microsoft Corporation
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 90.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 51.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day | Microsoft boss warns AI cyberattacks risk imposing a ‘permanent tax on the world’ | Is SPUS Worth Buying After A 10% Drop? | AI Can Really, Really Take Your Job, And Cripple The Economy | Ways to survive the AI trade in 2027, catalysts to Nvidia rally
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### 6701.T — research score 73.25 / technical score 83.0
+
+- Company: NEC CORP
+- Sector / industry: Technology / Information Technology Services
+- Growth score: 70.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 66.66666666666667
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models | It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation'
+
+### 5803.T — research score 73.21 / technical score 39.5
+
+- Company: FUJIKURA
+- Sector / industry: Industrials / Conglomerates
+- Growth score: 100.0
+- Quality score: 86.66666666666667
+- Valuation heuristic: 66.66666666666667
+- Data status: ok
+- Risk notes: Technical trend score is weak
+- Headlines: Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff | Fujikura (TSE:5803) Stock Could Be Cheap Based On Cash Flow | Fujikura (TSE:5803) Following Raised Outlook And Dividend Looks Cheap Or Still Pricey | Fujikura raises full-year forecast after 1H operating profit more than doubles | Kioxia Fell 13% and SoftBank Fell 7% as the Blue Wave Hit Tokyo
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### 5802.T — research score 73.17 / technical score 51.0
 
@@ -82,6 +97,32 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
+### PLTR — research score 72.17 / technical score 77.0
+
+- Company: Palantir Technologies Inc.
+- Sector / industry: Technology / Software - Infrastructure
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 18.333333333333332
+- Data status: ok
+- Risk notes: Valuation heuristic flags elevated valuation risk
+- Headlines: Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN | Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech | Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits? | Yorkville Ives picks five tech stocks for 2027 | Snowflake Stock And 2 US Software Names Investors Are Rechecking As Rates Stay Higher
+
+### NVDA — research score 71.88 / technical score 42.5
+
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 51.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Ways to survive the AI trade in 2027, catalysts to Nvidia rally | Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds' | Six catalysts contributing to Nvidia's latest stock rally | Futures up as Nvidia and Alphabet fuel rally, OpenAI stops training of experimental model | Senate passes chip export control legislation, House vote set for Monday
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
 ### 6857.T — research score 70.75 / technical score 53.0
 
 - Company: ADVANTEST CORP
@@ -91,48 +132,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 36.666666666666664
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound | Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound | Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next? | Asia stocks tumble as AI funding fears hammer chipmakers | Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### PLTR — research score 70.67 / technical score 71.0
-
-- Company: Palantir Technologies Inc.
-- Sector / industry: Technology / Software - Infrastructure
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 18.333333333333332
-- Data status: ok
-- Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys | This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir) | Is Fastly (FSLY) Priced For Too Much Future Cash Flow? | Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning? | Jim Cramer: Citi Sees Anthropic at “More Than a Trillion Dollars in Annual Sales” by 2031. It’s Cheaper Than Palantir
-
-### 6525.T — research score 70.62 / technical score 42.5
-
-- Company: KOKUSAI ELECTRIC CORPORATION
-- Sector / industry: Technology / Semiconductor Equipment & Materials
-- Growth score: 100.0
-- Quality score: 80.0
-- Valuation heuristic: 60.0
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Nvidia Outlook Damps Asian Stock Markets | AI, Oil Outlooks Relatively Calm, Asian Stock Markets Gain | Asia Stocks Get Tech Boost But Gains Look Fragile | Nvidia Results, AI-Sector Outlook Roil Asian Stock Markets | Asian Stock Markets Rise Amid CoreWeave Earnings-Trigged AI Optimism
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### NVDA — research score 70.38 / technical score 31.5
-
-- Company: NVIDIA Corporation
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 56.666666666666664
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: The stock market just staged a monster rally. Don't believe the hype. | Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad | Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing | The AI trade is back as funding fears ease | Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
+- Headlines: Global chip stocks climb as Asian gains spark hopes for AI rebound | Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound | Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound | Nikkei Death Cross Returns Two Days Before the BoJ Hike: What Next? | Asia stocks tumble as AI funding fears hammer chipmakers
 
 **Optional local-model review**
 
