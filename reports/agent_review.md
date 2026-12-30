@@ -4,7 +4,7 @@
 
 ## Highest research scores
 
-### META — research score 77.25 / technical score 74.0
+### META — research score 76.62 / technical score 71.5
 
 - Company: Meta Platforms, Inc.
 - Sector / industry: Communication Services / Internet Content & Information
@@ -13,24 +13,9 @@
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: 1 Stock That Could Deliver Monster Returns in 2027 | How to protect your portfolio from AI trade 'whiplash' | ‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer? | Meta’s 2026 Legal Bill Could Reach $45.8 Billion | Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk
+- Headlines: 'Humans are so stupid': Meta's AI chief on the future of business | The AI trade has swallowed the stock market. Investors are barely noticing — yet. | Snap joins Meta in striking historic social media settlement over child safety | Snapchat parent settles with states over claims of harm to teen mental health | Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes
 
-### 285A.T — research score 75.5 / technical score 37.0
-
-- Company: KIOXIA HOLDINGS CORPORATION
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 71.66666666666667
-- Data status: ok
-- Risk notes: Technical trend score is weak
-- Headlines: Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results | 3 Japanese Defensive Stocks With Up To 46% Net Profit Margin | Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### 5803.T — research score 74.25 / technical score 52.0
+### 5803.T — research score 75.0 / technical score 55.0
 
 - Company: FUJIKURA
 - Sector / industry: Industrials / Conglomerates
@@ -45,16 +30,16 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### 5802.T — research score 74.04 / technical score 54.5
+### 285A.T — research score 74.75 / technical score 34.0
 
-- Company: SUMITOMO ELECTRIC INDUSTRIES
-- Sector / industry: Consumer Cyclical / Auto Parts
-- Growth score: 90.0
-- Quality score: 73.33333333333333
-- Valuation heuristic: 78.33333333333333
+- Company: KIOXIA HOLDINGS CORPORATION
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 71.66666666666667
 - Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+- Risk notes: Technical trend score is weak
+- Headlines: Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results | 3 Japanese Defensive Stocks With Up To 46% Net Profit Margin | Top 3 Japanese Growth Stocks To Watch In December 2026 | Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback | Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan
 
 **Optional local-model review**
 
@@ -69,7 +54,37 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 28.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Marvell Was One of 2026’s Biggest Winners. Our Bull Case Puts It at $340+ | Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It? | Which corners of tech sector look best positioned to outperform in 2027? | Waiting On Nvidia Paid Off Only Half The Time | Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock
+- Headlines: Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Sandisk Stock Carries More Memory-Price Risk Than Micron | ‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES | Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction
+
+### 5802.T — research score 73.42 / technical score 52.0
+
+- Company: SUMITOMO ELECTRIC INDUSTRIES
+- Sector / industry: Consumer Cyclical / Auto Parts
+- Growth score: 90.0
+- Quality score: 73.33333333333333
+- Valuation heuristic: 78.33333333333333
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Sumitomo Electric Industries (TSE:5802) Stock May Be Undervalued As Cash Flow Builds | Sumitomo Electric Industries (TSE:5802) Stock May Be 47% Undervalued On Cash Flow | Sumitomo Electric Stocks Rise 5.99% After Raising Its Full-Year Profit Forecast | European Stock Indexes Mixed at Start of Crucial Week | Sumitomo Electric Industries Stock Gets A Lift From Raised Outlook
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
+
+### NVDA — research score 73.25 / technical score 43.0
+
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 56.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: In a record year for inflows, who were 2026's biggest ETF winners? | Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Prediction: This Magnificent Seven Stock Will Beat the Market in 2027 | Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### PLTR — research score 72.92 / technical score 80.0
 
@@ -80,7 +95,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Michael Burry Warns AI Spending Could Peak in 2027 | Cathie Wood Dumps $4 Million Worth of Palantir Stock | Michael Burry Spots a Big Problem With Nvidia Stock | Some of the wildest stuff tech CEOs said in 2026 | Stutland’s One Stock Pick For The AI Revolution Is Palantir
+- Headlines: Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More? | Wyoming declares state of emergency following cyberattacks on govt. websites | C3.ai Plummeted 52% Over The Last Month: This Boutique Investment Bank Predicts 230% Returns From Here | “Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway for Microsoft | Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher
 
 ### MSFT — research score 72.38 / technical score 54.5
 
@@ -91,22 +106,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: AI isn't triggering mass layoffs. It's quietly freezing out new grads. | $10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? | World's most valuable companies: How does Europe compare with the US? | 1 Stock That Could Deliver Monster Returns in 2027 | S&P 500 Today: What Investors Need to Know Before the Stock Market Opens
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
-### NVDA — research score 72.0 / technical score 43.0
-
-- Company: NVIDIA Corporation
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 51.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race? | Some of the wildest stuff tech CEOs said in 2026 | Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips | The Fed could become the biggest risk to the stock market in 2027 | Michael Burry Warns AI Spending Could Peak in 2027
+- Headlines: Microsoft's AI chief makes 15 bold predictions for 2027 | Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations | Musk, Altman and Amodei to Face Congress Over AI Regulation | Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate | Oracle vs Microsoft: comparing AI valuations and investment cases
 
 **Optional local-model review**
 
@@ -121,7 +121,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 60.0
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models | It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom | Qualcomm CEO on SpaceX deal: 'It's a great partnership' that will drive 'innovation'
+- Headlines: Reckitt shares gain on $425 mln U.S. formula settlement, buyback halted | Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models | It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett | Can NEC (TSE:6701) Still Look Undervalued As Quantum Security Progress Lifts Interest? | Qualcomm CEO Cristiano Amon on fueling the AI boom
 
 ### 6525.T — research score 67.12 / technical score 28.5
 
