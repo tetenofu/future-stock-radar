@@ -4,7 +4,7 @@
 
 ## Highest research scores
 
-### META — research score 76.62 / technical score 71.5
+### META — research score 76.0 / technical score 69.0
 
 - Company: Meta Platforms, Inc.
 - Sector / industry: Communication Services / Internet Content & Information
@@ -13,7 +13,11 @@
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: 'Humans are so stupid': Meta's AI chief on the future of business | The AI trade has swallowed the stock market. Investors are barely noticing — yet. | Snap joins Meta in striking historic social media settlement over child safety | Snapchat parent settles with states over claims of harm to teen mental health | Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes
+- Headlines: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback | Why Should Amazon Stock Holders Watch This Number? | What Apple needs to do — and not just say — about AI in 2027 | 28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip | Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### 5803.T — research score 75.0 / technical score 55.0
 
@@ -54,7 +58,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 28.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Sandisk Stock Carries More Memory-Price Risk Than Micron | ‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES | Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction
+- Headlines: Server Supply, Not PCs, Could Lift Intel Stock | Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy? | One Mystery Customer Accounts for 68% of What Broadcom Is Owed | Broadcom Will Lend Oracle Up to $15.7 Billion at 5.5% for Its Own Chips. That’s a Hidden Chip Discount | Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case
 
 ### 5802.T — research score 73.42 / technical score 52.0
 
@@ -71,21 +75,6 @@ skipped: max_llm_symbols limit
 
 skipped: max_llm_symbols limit
 
-### NVDA — research score 73.25 / technical score 43.0
-
-- Company: NVIDIA Corporation
-- Sector / industry: Technology / Semiconductors
-- Growth score: 100.0
-- Quality score: 93.33333333333333
-- Valuation heuristic: 56.666666666666664
-- Data status: ok
-- Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: In a record year for inflows, who were 2026's biggest ETF winners? | Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Prediction: This Magnificent Seven Stock Will Beat the Market in 2027 | Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.
-
-**Optional local-model review**
-
-skipped: max_llm_symbols limit
-
 ### PLTR — research score 72.92 / technical score 80.0
 
 - Company: Palantir Technologies Inc.
@@ -95,7 +84,22 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More? | Wyoming declares state of emergency following cyberattacks on govt. websites | C3.ai Plummeted 52% Over The Last Month: This Boutique Investment Bank Predicts 230% Returns From Here | “Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway for Microsoft | Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher
+- Headlines: Palantir stock hits record high as its biggest Pentagon contract surges | Palantir stock closes at a record high, up 20% this year | Dan Ives Sees Up to 51% Upside in Microsoft From Here | CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated | Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?
+
+### NVDA — research score 72.75 / technical score 41.0
+
+- Company: NVIDIA Corporation
+- Sector / industry: Technology / Semiconductors
+- Growth score: 100.0
+- Quality score: 93.33333333333333
+- Valuation heuristic: 56.666666666666664
+- Data status: ok
+- Risk notes: No automatic red flag from available fields; primary-source verification still required
+- Headlines: Growth stocks got punched in the mouth in 2026. Don't count them out. | Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day | FTSE 100 beats Wall Street as Nvidia scandal roils tech sector | Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher. | Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?
+
+**Optional local-model review**
+
+skipped: max_llm_symbols limit
 
 ### MSFT — research score 72.38 / technical score 54.5
 
@@ -106,7 +110,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Microsoft's AI chief makes 15 bold predictions for 2027 | Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations | Musk, Altman and Amodei to Face Congress Over AI Regulation | Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate | Oracle vs Microsoft: comparing AI valuations and investment cases
+- Headlines: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback | Retiring From Microsoft? Don't Roll Your Shares Over Yet | ‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand | Dan Ives Sees Up to 51% Upside in Microsoft From Here | Before 2027 Begins: This Year's Unpredictable Moments
 
 **Optional local-model review**
 
