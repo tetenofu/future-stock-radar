@@ -13,7 +13,7 @@
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback | Why Should Amazon Stock Holders Watch This Number? | What Apple needs to do — and not just say — about AI in 2027 | 28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip | Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta
+- Headlines: Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026 | Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s | Living On AOM? One Fall Took $200,000 Off $1M | Opinion: “Three to Four Trillion” Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia? | Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don’t Have
 
 **Optional local-model review**
 
@@ -58,7 +58,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 28.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Server Supply, Not PCs, Could Lift Intel Stock | Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy? | One Mystery Customer Accounts for 68% of What Broadcom Is Owed | Broadcom Will Lend Oracle Up to $15.7 Billion at 5.5% for Its Own Chips. That’s a Hidden Chip Discount | Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case
+- Headlines: Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest | Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing | Own Nvidia? Its Recovery Waits On Trust, Not Rates | Will JPMorgan's JEPQ Hold Up When Stocks Fall? | Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks
 
 ### 5802.T — research score 73.42 / technical score 52.0
 
@@ -84,7 +84,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 18.333333333333332
 - Data status: ok
 - Risk notes: Valuation heuristic flags elevated valuation risk
-- Headlines: Palantir stock hits record high as its biggest Pentagon contract surges | Palantir stock closes at a record high, up 20% this year | Dan Ives Sees Up to 51% Upside in Microsoft From Here | CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated | Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?
+- Headlines: The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead | Salesforce's Sales Sped Up While Its Stock Sank | Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy? | Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch? | Palantir Stock at a Record High: Strong Business, Steep Price
 
 ### NVDA — research score 72.75 / technical score 41.0
 
@@ -95,7 +95,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 56.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Growth stocks got punched in the mouth in 2026. Don't count them out. | Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day | FTSE 100 beats Wall Street as Nvidia scandal roils tech sector | Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher. | Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?
+- Headlines: Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year | Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman | Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest | US chip curbs on China set to become law, risking renewed trade tensions | A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock
 
 **Optional local-model review**
 
@@ -110,7 +110,7 @@ skipped: max_llm_symbols limit
 - Valuation heuristic: 51.666666666666664
 - Data status: ok
 - Risk notes: No automatic red flag from available fields; primary-source verification still required
-- Headlines: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback | Retiring From Microsoft? Don't Roll Your Shares Over Yet | ‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand | Dan Ives Sees Up to 51% Upside in Microsoft From Here | Before 2027 Begins: This Year's Unpredictable Moments
+- Headlines: A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock | Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026 | Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First | Is Your Advisor Losing You Money, Or The Market? | How Should Your Child Empty A $2 Million IRA?
 
 **Optional local-model review**
 
